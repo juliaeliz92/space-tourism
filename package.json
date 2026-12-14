@@ -20,7 +20,7 @@
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "autoprefixer": "^10.4.19",
-    "eslint": "^8",
+    "eslint": "^10",
     "eslint-config-next": "16.0.6",
     "postcss": "^8",
     "postcss-import": "^16.1.0",
